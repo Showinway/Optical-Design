@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "meshes": [
+    [
+      "EM-LSS90-300C1",
+      "base",
+      9999
+    ],
+    [
+      "EM-LSS90-300C1",
+      "carriage",
+      8500
+    ],
+    [
+      "ODL600_M-Step",
+      "base",
+      10000
+    ],
+    [
+      "ODL600_M-Step",
+      "carriage",
+      8499
+    ],
+    [
+      "SPDM25B",
+      "body",
+      11999
+    ],
+    [
+      "LBSPCM-4",
+      "body",
+      8000
+    ]
+  ],
+  "checks": [
+    "finite triangular mesh",
+    "triangle budget <20000 per file",
+    "saved metadata bounds agree",
+    "source SHA256 unchanged",
+    "stage base z=0",
+    "deck z=45/50",
+    "SPDM optic/base offset18",
+    "maximum simplification bounds change below0.1mm"
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "format": "optolayout",
+  "version": 1,
+  "table": {
+    "name": "Objective, CCD and free-wavelength source",
+    "width": 1450,
+    "height": 650,
+    "hole_pitch": 25.4,
+    "hole_offset": 12.7,
+    "cutouts": [],
+    "center_holes": false,
+    "style": "grid",
+    "hole_diameter": 6.6,
+    "edge_margin": 0.0,
+    "grid_holes": true
+  },
+  "components": [
+    {
+      "id": "c_tls",
+      "type": "laser_lbl_model",
+      "x": 250,
+      "y": 300,
+      "angle": 0,
+      "label": "TLS1",
+      "part_number": "LBL-473-100mW (shape only)",
+      "notes": "",
+      "sch_id": "tls",
+      "auto_angle": true,
+      "pinned": true,
+      "optics": {
+        "wavelength_nm": 532.25
+      }
+    },
+    {
+      "id": "c_obj",
+      "type": "objective_hp50",
+      "x": 650,
+      "y": 300,
+      "angle": 0,
+      "label": "OBJ1",
+      "part_number": "HP-PLNAPO50XNIR-HR",
+      "notes": "",
+      "sch_id": "obj",
+      "auto_angle": true,
+      "pinned": true,
+      "optics": {
+        "wavelength_nm": 532.25,
+        "immersion_n": 1.0
+      }
+    },
+    {
+      "id": "c_ccd",
+      "type": "ccd_hsc410",
+      "x": 1000,
+      "y": 300,
+      "angle": 180,
+      "label": "CCD1",
+      "part_number": "HSC-410 (shape only)",
+      "notes": "",
+      "sch_id": "ccd",
+      "auto_angle": true,
+      "pinned": true,
+      "optics": {}
+    }
+  ],
+  "beams": [
+    {
+      "id": "k0",
+      "source": "c_tls",
+      "target": "c_obj",
+      "color": "#2e9e3e",
+      "wavelength_nm": 532.25,
+      "label": ""
+    },
+    {
+      "id": "k1",
+      "source": "c_obj",
+      "target": "c_ccd",
+      "color": "#2e9e3e",
+      "wavelength_nm": 532.25,
+      "label": ""
+    }
+  ],
+  "measurement_points": [],
+  "schematic": {
+    "elements": [
+      {
+        "id": "tls",
+        "kind": "variable_laser",
+        "x": 0,
+        "y": 0,
+        "angle": 0.0,
+        "label": "TLS1",
+        "notes": "Component demonstration only; source wavelength and air index are example settings.",
+        "part": "laser_lbl_model",
+        "part_number": "",
+        "auto_angle": true,
+        "optics": {
+          "wavelength_nm": 532.25
+        }
+      },
+      {
+        "id": "obj",
+        "kind": "objective",
+        "x": 160,
+        "y": 0,
+        "angle": 0.0,
+        "label": "OBJ1",
+        "notes": "Component demonstration only; source wavelength and air index are example settings.",
+        "part": "objective_hp50",
+        "part_number": "",
+        "auto_angle": true,
+        "optics": {
+          "wavelength_nm": 532.25,
+          "immersion_n": 1.0
+        }
+      },
+      {
+        "id": "ccd",
+        "kind": "ccd",
+        "x": 320,
+        "y": 0,
+        "angle": 0.0,
+        "label": "CCD1",
+        "notes": "Component demonstration only; source wavelength and air index are example settings.",
+        "part": "ccd_hsc410",
+        "part_number": "",
+        "auto_angle": true,
+        "optics": {}
+      }
+    ],
+    "links": [
+      {
+        "id": "k0",
+        "source": "tls",
+        "target": "obj",
+        "color": "#2e9e3e",
+        "wavelength_nm": 532.25,
+        "label": ""
+      },
+      {
+        "id": "k1",
+        "source": "obj",
+        "target": "ccd",
+        "color": "#2e9e3e",
+        "wavelength_nm": 532.25,
+        "label": ""
+      }
+    ]
+  },
+  "lab_sheet": {
+    "points": [],
+    "names": {},
+    "include_log": true,
+    "history": 1,
+    "include_picture": true
+  }
+}

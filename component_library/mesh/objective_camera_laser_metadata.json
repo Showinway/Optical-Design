@@ -1,0 +1,423 @@
+{
+  "HP-PLNAPO50XNIR-HR": {
+    "source": "H:\\All for PHD science\\Optical-Layout-Designer-main\\component_library\\incoming\\HP-PLNAPO50XNIR-HR\\STEP\u6a21\u578b-HP-PLNAPO50XNIR-HR.stp",
+    "source_sha256": "b590c8fd3dbfb1fb245cd94590b13ef74a7f045df17529ae276003fd71e100d6",
+    "source_units": "OpenCascade STEP reader normalized to mm",
+    "scale": 1.0,
+    "pose": {
+      "file": "Objective-HP50.ply",
+      "origin": [
+        -1.8,
+        0,
+        0
+      ],
+      "x": [
+        -1,
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0,
+        1
+      ],
+      "target": 12000,
+      "reference": "Front circular optical disk center, vendor face 924 (radius 9 mm); coincident with mechanical front plane.",
+      "evidence": "Eight solids. Front disk solid 5 x=-1.8..-0.2; rear threaded mount at x=89.2..94.2. PDF 91 mm barrel + 5 mm thread = 96 mm overall."
+    },
+    "source_part_count": 8,
+    "source_to_local_rotation_rows": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "exact_tessellated_bounds": [
+      -96.0,
+      1.0436096431476471e-14,
+      -20.149131486957007,
+      20.149131486957,
+      -20.1204491725768,
+      20.148581659335665
+    ],
+    "exact_cad_bounds": [
+      -96.0,
+      1.0436096431476471e-14,
+      -20.149131586957004,
+      20.149131586957,
+      -20.120449272576835,
+      20.1500001
+    ],
+    "exact_cad_dimensions": [
+      96.00000000000001,
+      40.29826317391401,
+      40.270449372576834
+    ],
+    "exact_footprint3d": [
+      [
+        -96.0,
+        1.0436096431476471e-14
+      ],
+      [
+        -20.149131586957004,
+        20.149131586957
+      ]
+    ],
+    "base_to_optical_axis_mm": 20.120449272576835,
+    "base_reference": "Radial body envelope only; separate support required",
+    "file": "Objective-HP50.ply",
+    "triangles": 12000,
+    "bytes": 454343,
+    "bounds": [
+      -96.00005340576172,
+      1.0436096431476471e-14,
+      -20.158538818359375,
+      20.149131774902344,
+      -20.129045486450195,
+      20.151824951171875
+    ],
+    "dimensions": [
+      96.00005340576173,
+      40.30767059326172,
+      40.28087043762207
+    ],
+    "footprint3d": [
+      [
+        -96.00005340576172,
+        1.0436096431476471e-14
+      ],
+      [
+        -20.158538818359375,
+        20.149131774902344
+      ]
+    ],
+    "max_decimation_bound_change_mm": 0.009407331402368158,
+    "drawing_source": "H:\\All for PHD science\\Optical-Layout-Designer-main\\component_library\\incoming\\HP-PLNAPO50XNIR-HR\\PDF\u56fe\u7eb8-HP-PLNAPO50XNIR-HR.pdf",
+    "drawing_sha256": "7ae54a016b8bdd5e4660334eb08997aed4188f49a35155c198eadd0758f59dd6"
+  },
+  "HSC-410": {
+    "source": "H:\\All for PHD science\\Optical-Layout-Designer-main\\component_library\\incoming\\HSC-410\\STEP\u6a21\u578b-HSC-410.step",
+    "source_sha256": "f4acfe9a7a21ab5609e882d9a7144a56ee4a1e8d23a88947e65fd902d6849103",
+    "source_units": "OpenCascade STEP reader normalized to mm",
+    "scale": 1.0,
+    "pose": {
+      "file": "CCD-HSC410.ply",
+      "origin": [
+        -26.00016886615,
+        12.52027596167,
+        170.28045883064
+      ],
+      "x": [
+        0,
+        0,
+        1
+      ],
+      "z": [
+        -1,
+        0,
+        0
+      ],
+      "target": 18000,
+      "reference": "External input reference at the on-axis vertex of the front glass surface, NOT sensor plane.",
+      "evidence": "Front glass is spherical faces 12036/12037: radius 17.799, center vendor (-26.00016886615,12.52027596167,152.48145883064). Front vertex z=170.28045883064. Outer front rim is z=186.49980754975 (16.21934871911 mm ahead). Optical axis is shared by front housing cylinders. Sensor location undocumented.",
+      "sensor_plane_mm": null,
+      "function": "Generic CCD geometry only; no pushbroom/hyperspectral capability is implied."
+    },
+    "source_part_count": 296,
+    "source_to_local_rotation_rows": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0
+      ]
+    ],
+    "exact_tessellated_bounds": [
+      -305.28045883064,
+      16.219348719110002,
+      -92.02027596295999,
+      66.97972403833,
+      -99.50016886615,
+      51.49983113385
+    ],
+    "exact_cad_bounds": [
+      -305.28045893063995,
+      16.21934871911003,
+      -92.02027606167,
+      66.97972413833,
+      -99.50016896615,
+      51.49983113385
+    ],
+    "exact_cad_dimensions": [
+      321.49980764975,
+      159.0000002,
+      151.0000001
+    ],
+    "exact_footprint3d": [
+      [
+        -305.28045893063995,
+        16.21934871911003
+      ],
+      [
+        -92.02027606167,
+        66.97972413833
+      ]
+    ],
+    "base_to_optical_axis_mm": 99.50016896615,
+    "base_reference": "Lowest external CAD point with no support attached",
+    "decimation_cleanup": {
+      "method": "Clamp only foot-bottom overshoot to analytic CAD plane",
+      "plane_local_z_mm": -99.50016896615,
+      "corrected_vertices": 6,
+      "max_correction_mm": 0.39048004150390625,
+      "optical_frame_translation_mm": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.0
+    },
+    "file": "CCD-HSC410.ply",
+    "triangles": 18000,
+    "bytes": 904271,
+    "bounds": [
+      -305.33935546875,
+      16.211414337158203,
+      -92.0202865600586,
+      66.97972106933594,
+      -99.50016784667969,
+      51.49770736694336
+    ],
+    "dimensions": [
+      321.5507698059082,
+      159.00000762939453,
+      150.99787521362305
+    ],
+    "footprint3d": [
+      [
+        -305.33935546875,
+        16.211414337158203
+      ],
+      [
+        -92.0202865600586,
+        66.97972106933594
+      ]
+    ],
+    "max_decimation_bound_change_mm": 0.058896638110013555,
+    "drawing_source": "H:\\All for PHD science\\Optical-Layout-Designer-main\\component_library\\incoming\\HSC-410\\PDF\u56fe\u7eb8-HSC-410.pdf",
+    "drawing_sha256": "336feaa5eccf983baeec230822d5fe2c198cb82d5af9f36a6329443dceae3133"
+  },
+  "LBL-473-100mW": {
+    "source": "H:\\All for PHD science\\Optical-Layout-Designer-main\\component_library\\incoming\\LBL-473-100mW\\\u5355\u7eb5\u6a21\u6fc0\u5149\u5668\u53ca\u63a7\u5236\u5668\u6a21\u578b-LBL-473-100mW.step",
+    "source_sha256": "9d59232b4b90f2a3d5b6cf5a9d1d619627a3c8d872f1f3e0ebaf67b791fc9f4b",
+    "source_units": "OpenCascade STEP reader normalized to mm",
+    "scale": 1.0,
+    "pose": {
+      "file": "Laser-LBL.ply",
+      "origin": [
+        -92.0809526351018,
+        9.46911216487568,
+        -2.4
+      ],
+      "x": [
+        -1,
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0,
+        -1
+      ],
+      "target": 12000,
+      "reference": "Output aperture center at front plate plane, vendor face 128 / coaxial radius 1.75 mm cylinder face 123.",
+      "evidence": "Solids 0..6 are laser head + 210x70x8 mm adapter; solids 7..72 are separated controller. Adapter outer base z=33, beam z=-2.4 gives 35.4 mm height. Adapter projects ahead of aperture below beam.",
+      "function": "Geometry only; wavelength and power are application parameters, independent of model name."
+    },
+    "source_part_count": 73,
+    "included_solid_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "excluded_controller_solid_indices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72
+    ],
+    "excluded_controller_source_bounds_xyz_min_max": [
+      -142.5013245145586,
+      107.63467321075309,
+      -45.53809151402522,
+      134.44380666740184,
+      271.5062388171209,
+      70.95006975206216
+    ],
+    "source_to_local_rotation_rows": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ]
+    ],
+    "exact_tessellated_bounds": [
+      -177.50000000000009,
+      32.5,
+      -28.00000000000003,
+      42.00000000000002,
+      -35.4,
+      22.6
+    ],
+    "exact_cad_bounds": [
+      -177.50000000000009,
+      32.500000000000085,
+      -28.000000000000036,
+      42.00000000000011,
+      -35.40000000000013,
+      22.600000000000016
+    ],
+    "exact_cad_dimensions": [
+      210.00000000000017,
+      70.00000000000014,
+      58.00000000000014
+    ],
+    "exact_footprint3d": [
+      [
+        -177.50000000000009,
+        32.500000000000085
+      ],
+      [
+        -28.000000000000036,
+        42.00000000000011
+      ]
+    ],
+    "base_to_optical_axis_mm": 35.40000000000013,
+    "base_reference": "Lowest external CAD point with no support attached",
+    "file": "Laser-LBL.ply",
+    "triangles": 12000,
+    "bytes": 440423,
+    "bounds": [
+      -177.5,
+      32.5,
+      -28.0,
+      42.0,
+      -35.400001525878906,
+      22.600004196166992
+    ],
+    "dimensions": [
+      210.0,
+      70.0,
+      58.0000057220459
+    ],
+    "footprint3d": [
+      [
+        -177.5,
+        32.5
+      ],
+      [
+        -28.0,
+        42.0
+      ]
+    ],
+    "max_decimation_bound_change_mm": 4.1961669907664145e-06,
+    "drawing_source": "H:\\All for PHD science\\Optical-Layout-Designer-main\\component_library\\incoming\\LBL-473-100mW\\\u5355\u7eb5\u6a21\u6fc0\u5149\u5668\u5c3a\u5bf8\u56fe-LBL-473-100mW.pdf",
+    "drawing_sha256": "6d5ee8dda46826b162a365b3773ed3370c63635b2ec65b2cf943b87aaa432f1a"
+  }
+}

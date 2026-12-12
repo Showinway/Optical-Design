@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="324.556mm" height="151.694mm"
+ viewBox="0 0 920 430"
+ xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.2" baseProfile="tiny">
+<title>Qt SVG Document</title>
+<desc>Generated with Qt</desc>
+<defs>
+</defs>
+<g fill="none" stroke="black" stroke-width="1" fill-rule="evenodd" stroke-linecap="square" stroke-linejoin="bevel" >
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Sans Serif" font-size="9" font-weight="400" font-style="normal" 
+>
+<rect x="0" y="0" width="920" height="430"/>
+</g>
+
+<g fill="none" stroke="#1a1a1a" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Microsoft YaHei" font-size="15" font-weight="400" font-style="normal" 
+>
+<text fill="#1a1a1a" fill-opacity="1" stroke="none" xml:space="preserve" x="28" y="33.8594" font-family="Microsoft YaHei" font-size="15" font-weight="400" font-style="normal" 
+ >新器件 </text>
+<text fill="#1a1a1a" fill-opacity="1" stroke="none" xml:space="preserve" x="77.4375" y="33.8594" font-family="Microsoft YaHei" font-size="15" font-weight="400" font-style="normal" 
+ >Symbol </text>
+<text fill="#1a1a1a" fill-opacity="1" stroke="none" xml:space="preserve" x="135.234" y="33.8594" font-family="Microsoft YaHei" font-size="15" font-weight="400" font-style="normal" 
+ >草案（尚未接入软件）</text>
+</g>
+
+<g fill="none" stroke="#686868" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+>
+<text fill="#686868" fill-opacity="1" stroke="none" xml:space="preserve" x="28" y="68.5781" font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+ >左：列表尺寸   右：放大细节</text>
+</g>
+
+<g fill="#e2e5e6" fill-opacity="1" stroke="#1a1a1a" stroke-opacity="1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.652174,0,0,0.652174,49,132)"
+font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+>
+<rect x="-17" y="-7" width="34" height="14"/>
+<polyline fill="none" vector-effect="none" points="-16,-4 16,-4 " />
+<polyline fill="none" vector-effect="none" points="-16,4 16,4 " />
+</g>
+
+<g fill="#fafaf8" fill-opacity="1" stroke="#1a1a1a" stroke-opacity="1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.652174,0,0,0.652174,49,132)"
+font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+>
+<rect x="-9" y="-10" width="18" height="20"/>
+<circle cx="-5" cy="-6" r="0.9"/>
+<circle cx="-5" cy="6" r="0.9"/>
+<circle cx="5" cy="-6" r="0.9"/>
+<circle cx="5" cy="6" r="0.9"/>
+</g>
+
+<g fill="#fafaf8" fill-opacity="1" stroke="#3e6f91" stroke-opacity="1" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.652174,0,0,0.652174,49,132)"
+font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="-14,16 14,16 " />
+<polyline fill="none" vector-effect="none" points="-10,13 -14,16 -10,19 " />
+<polyline fill="none" vector-effect="none" points="10,13 14,16 10,19 " />
+</g>
+
+<g fill="none" stroke="#686868" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="none" stroke="#1a1a1a" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="11" font-weight="400" font-style="normal" 
+>
+<text fill="#1a1a1a" fill-opacity="1" stroke="none" xml:space="preserve" x="77" y="126.953" font-family="Arial" font-size="11" font-weight="400" font-style="normal" 
+ >Translation stage</text>
+</g>
+
+<g fill="none" stroke="#686868" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+>
+<text fill="#686868" fill-opacity="1" stroke="none" xml:space="preserve" x="77" y="157.578" font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+ >位移台 · 导轨与滑台</text>
+</g>
+
+<g fill="#e2e5e6" fill-opacity="1" stroke="#1a1a1a" stroke-opacity="1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(2.1,0,0,2.1,735,132)"
+font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+>
+<rect x="-17" y="-7" width="34" height="14"/>
+<polyline fill="none" vector-effect="none" points="-16,-4 16,-4 " />
+<polyline fill="none" vector-effect="none" points="-16,4 16,4 " />
+</g>
+
+<g fill="#fafaf8" fill-opacity="1" stroke="#1a1a1a" stroke-opacity="1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(2.1,0,0,2.1,735,132)"
+font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+>
+<rect x="-9" y="-10" width="18" height="20"/>
+<circle cx="-5" cy="-6" r="0.9"/>
+<circle cx="-5" cy="6" r="0.9"/>
+<circle cx="5" cy="-6" r="0.9"/>
+<circle cx="5" cy="6" r="0.9"/>
+</g>
+
+<g fill="#fafaf8" fill-opacity="1" stroke="#3e6f91" stroke-opacity="1" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" transform="matrix(2.1,0,0,2.1,735,132)"
+font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="-14,16 14,16 " />
+<polyline fill="none" vector-effect="none" points="-10,13 -14,16 -10,19 " />
+<polyline fill="none" vector-effect="none" points="10,13 14,16 10,19 " />
+</g>
+
+<g fill="none" stroke="#686868" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="none" stroke="#b77fd0" stroke-opacity="1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.652174,0,0,0.652174,49,240)"
+font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="-21,0 -8,0 " />
+<polyline fill="none" vector-effect="none" points="-13,-3 -8,0 -13,3 " />
+</g>
+
+<g fill="#e5e7e7" fill-opacity="1" stroke="#1a1a1a" stroke-opacity="1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.652174,0,0,0.652174,49,240)"
+font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+>
+<rect x="-7" y="-10" width="17" height="20"/>
+</g>
+
+<g fill="#bfdce7" fill-opacity="1" stroke="#1a1a1a" stroke-opacity="1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.652174,0,0,0.652174,49,240)"
+font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+>
+<rect x="-7" y="-6" width="4" height="12"/>
+</g>
+
+<g fill="#bfdce7" fill-opacity="1" stroke="#3e6f91" stroke-opacity="1" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.652174,0,0,0.652174,49,240)"
+font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="10,2 13,2 15,-4 17,5 19,0 22,0 " />
+</g>
+
+<g fill="none" stroke="#686868" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="none" stroke="#1a1a1a" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="11" font-weight="400" font-style="normal" 
+>
+<text fill="#1a1a1a" fill-opacity="1" stroke="none" xml:space="preserve" x="77" y="234.953" font-family="Arial" font-size="11" font-weight="400" font-style="normal" 
+ >Photodetector</text>
+</g>
+
+<g fill="none" stroke="#686868" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+>
+<text fill="#686868" fill-opacity="1" stroke="none" xml:space="preserve" x="77" y="265.578" font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+ >光电探测器 · 入光窗口与模拟信号</text>
+</g>
+
+<g fill="none" stroke="#b77fd0" stroke-opacity="1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(2.1,0,0,2.1,735,240)"
+font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="-21,0 -8,0 " />
+<polyline fill="none" vector-effect="none" points="-13,-3 -8,0 -13,3 " />
+</g>
+
+<g fill="#e5e7e7" fill-opacity="1" stroke="#1a1a1a" stroke-opacity="1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(2.1,0,0,2.1,735,240)"
+font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+>
+<rect x="-7" y="-10" width="17" height="20"/>
+</g>
+
+<g fill="#bfdce7" fill-opacity="1" stroke="#1a1a1a" stroke-opacity="1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(2.1,0,0,2.1,735,240)"
+font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+>
+<rect x="-7" y="-6" width="4" height="12"/>
+</g>
+
+<g fill="#bfdce7" fill-opacity="1" stroke="#3e6f91" stroke-opacity="1" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" transform="matrix(2.1,0,0,2.1,735,240)"
+font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="10,2 13,2 15,-4 17,5 19,0 22,0 " />
+</g>
+
+<g fill="none" stroke="#686868" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#e5e7e7" fill-opacity="1" stroke="#1a1a1a" stroke-opacity="1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.652174,0,0,0.652174,49,348)"
+font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+>
+<rect x="-19" y="-12" width="38" height="24"/>
+</g>
+
+<g fill="#fbfbf8" fill-opacity="1" stroke="#1a1a1a" stroke-opacity="1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.652174,0,0,0.652174,49,348)"
+font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+>
+<rect x="-14" y="-8" width="28" height="9"/>
+</g>
+
+<g fill="#fbfbf8" fill-opacity="1" stroke="#1a1a1a" stroke-opacity="1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.652174,0,0,0.652174,49,348)"
+font-family="Arial" font-size="5" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#fbfbf8" fill-opacity="1" stroke="#1a1a1a" stroke-opacity="1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.652174,0,0,0.652174,49,348)"
+font-family="Arial" font-size="5" font-weight="400" font-style="normal" 
+>
+<text fill="#1a1a1a" fill-opacity="1" stroke="none" xml:space="preserve" x="-4.14063" y="-1.76563" font-family="Arial" font-size="5" font-weight="400" font-style="normal" 
+ >123</text>
+</g>
+
+<g fill="#fbfbf8" fill-opacity="1" stroke="#3e6f91" stroke-opacity="1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.652174,0,0,0.652174,49,348)"
+font-family="Arial" font-size="5" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="-14,7 -10,7 -10,3 -6,3 -6,7 2,7 2,3 6,3 6,7 14,7 " />
+</g>
+
+<g fill="none" stroke="#686868" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="none" stroke="#1a1a1a" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="11" font-weight="400" font-style="normal" 
+>
+<text fill="#1a1a1a" fill-opacity="1" stroke="none" xml:space="preserve" x="77" y="342.953" font-family="Arial" font-size="11" font-weight="400" font-style="normal" 
+ >Counter (type pending)</text>
+</g>
+
+<g fill="none" stroke="#686868" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+>
+<text fill="#686868" fill-opacity="1" stroke="none" xml:space="preserve" x="77" y="373.578" font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+ >计数器 · 类型待源文件确认</text>
+</g>
+
+<g fill="#e5e7e7" fill-opacity="1" stroke="#1a1a1a" stroke-opacity="1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(2.1,0,0,2.1,735,348)"
+font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+>
+<rect x="-19" y="-12" width="38" height="24"/>
+</g>
+
+<g fill="#fbfbf8" fill-opacity="1" stroke="#1a1a1a" stroke-opacity="1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(2.1,0,0,2.1,735,348)"
+font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+>
+<rect x="-14" y="-8" width="28" height="9"/>
+</g>
+
+<g fill="#fbfbf8" fill-opacity="1" stroke="#1a1a1a" stroke-opacity="1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(2.1,0,0,2.1,735,348)"
+font-family="Arial" font-size="5" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#fbfbf8" fill-opacity="1" stroke="#1a1a1a" stroke-opacity="1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" transform="matrix(2.1,0,0,2.1,735,348)"
+font-family="Arial" font-size="5" font-weight="400" font-style="normal" 
+>
+<text fill="#1a1a1a" fill-opacity="1" stroke="none" xml:space="preserve" x="-4.14063" y="-1.76563" font-family="Arial" font-size="5" font-weight="400" font-style="normal" 
+ >123</text>
+</g>
+
+<g fill="#fbfbf8" fill-opacity="1" stroke="#3e6f91" stroke-opacity="1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" transform="matrix(2.1,0,0,2.1,735,348)"
+font-family="Arial" font-size="5" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="-14,7 -10,7 -10,3 -6,3 -6,7 2,7 2,3 6,3 6,7 14,7 " />
+</g>
+
+<g fill="none" stroke="#686868" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Microsoft YaHei" font-size="10" font-weight="400" font-style="normal" 
+>
+</g>
+</g>
+</svg>

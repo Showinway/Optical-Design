@@ -1,0 +1,316 @@
+{
+  "format": "optolayout",
+  "version": 1,
+  "table": {
+    "name": "Stages and photon counting demo",
+    "width": 2000,
+    "height": 1100,
+    "hole_pitch": 25.4,
+    "hole_offset": 12.7,
+    "cutouts": [],
+    "center_holes": false,
+    "style": "grid",
+    "hole_diameter": 6.6,
+    "edge_margin": 0.0,
+    "grid_holes": true
+  },
+  "components": [
+    {
+      "id": "c_laser",
+      "type": "beam_entry",
+      "x": 190,
+      "y": 280,
+      "angle": 0,
+      "label": "IN",
+      "part_number": "",
+      "notes": "",
+      "sch_id": "laser",
+      "auto_angle": false,
+      "pinned": true,
+      "optics": {}
+    },
+    {
+      "id": "c_stage",
+      "type": "stage_em_lss90",
+      "x": 550,
+      "y": 300,
+      "angle": 0,
+      "label": "STG1",
+      "part_number": "EM-LSS90-300C1",
+      "notes": "",
+      "sch_id": "stage",
+      "auto_angle": false,
+      "pinned": true,
+      "optics": {
+        "position_mm": 30,
+        "reference_mm": 0
+      }
+    },
+    {
+      "id": "c_m1",
+      "type": "mirror_half_in",
+      "x": 560.0,
+      "y": 280.0,
+      "angle": 225.0,
+      "label": "M1",
+      "part_number": "KM05",
+      "notes": "",
+      "sch_id": "m1",
+      "auto_angle": false,
+      "pinned": true,
+      "optics": {},
+      "mount": {
+        "stage_id": "stage",
+        "x_mm": -20,
+        "y_mm": -20,
+        "angle_deg": 225,
+        "height_mm": 50.8
+      }
+    },
+    {
+      "id": "c_m2",
+      "type": "mirror_half_in",
+      "x": 560.0,
+      "y": 320.0,
+      "angle": 135.0,
+      "label": "M2",
+      "part_number": "KM05",
+      "notes": "",
+      "sch_id": "m2",
+      "auto_angle": false,
+      "pinned": true,
+      "optics": {},
+      "mount": {
+        "stage_id": "stage",
+        "x_mm": -20,
+        "y_mm": 20,
+        "angle_deg": 135,
+        "height_mm": 50.8
+      }
+    },
+    {
+      "id": "c_spd",
+      "type": "spdm25b",
+      "x": 190,
+      "y": 320,
+      "angle": 0,
+      "label": "SPD1",
+      "part_number": "SPDM25B",
+      "notes": "",
+      "sch_id": "spd",
+      "auto_angle": false,
+      "pinned": true,
+      "optics": {
+        "input_power_pw": 0.001,
+        "dark_cps": 0,
+        "integration_s": 1
+      }
+    },
+    {
+      "id": "c_counter",
+      "type": "lbspcm4",
+      "x": 1650,
+      "y": 300,
+      "angle": 0,
+      "label": "CNT1",
+      "part_number": "LBSPCM-4",
+      "notes": "",
+      "sch_id": "counter",
+      "auto_angle": false,
+      "pinned": true,
+      "optics": {
+        "gate_s": 1,
+        "channels": {
+          "CH1": "spd"
+        }
+      }
+    },
+    {
+      "id": "c_odl",
+      "type": "delay_odl600",
+      "x": 950,
+      "y": 800,
+      "angle": 0,
+      "label": "ODL1",
+      "part_number": "ODL600/M",
+      "notes": "",
+      "sch_id": "odl",
+      "auto_angle": false,
+      "pinned": true,
+      "optics": {
+        "position_mm": 100,
+        "reference_mm": 0
+      }
+    }
+  ],
+  "beams": [
+    {
+      "id": "k0",
+      "source": "c_laser",
+      "target": "c_m1",
+      "color": "#b0122b",
+      "wavelength_nm": 850,
+      "label": ""
+    },
+    {
+      "id": "k1",
+      "source": "c_m1",
+      "target": "c_m2",
+      "color": "#b0122b",
+      "wavelength_nm": 850,
+      "label": ""
+    },
+    {
+      "id": "k2",
+      "source": "c_m2",
+      "target": "c_spd",
+      "color": "#b0122b",
+      "wavelength_nm": 850,
+      "label": ""
+    }
+  ],
+  "measurement_points": [],
+  "schematic": {
+    "elements": [
+      {
+        "id": "laser",
+        "kind": "laser",
+        "x": 0,
+        "y": 0,
+        "angle": 0,
+        "label": "IN",
+        "notes": "",
+        "part": "beam_entry",
+        "part_number": "",
+        "auto_angle": false,
+        "optics": {}
+      },
+      {
+        "id": "stage",
+        "kind": "translation_stage",
+        "x": 130,
+        "y": -120,
+        "angle": 0,
+        "label": "STG1",
+        "notes": "",
+        "part": "stage_em_lss90",
+        "part_number": "",
+        "auto_angle": false,
+        "optics": {
+          "position_mm": 30,
+          "reference_mm": 0
+        }
+      },
+      {
+        "id": "m1",
+        "kind": "mirror",
+        "x": 260,
+        "y": 0,
+        "angle": 0,
+        "label": "M1",
+        "notes": "",
+        "part": "mirror_half_in",
+        "part_number": "",
+        "auto_angle": false,
+        "optics": {}
+      },
+      {
+        "id": "m2",
+        "kind": "mirror",
+        "x": 390,
+        "y": 0,
+        "angle": 0,
+        "label": "M2",
+        "notes": "",
+        "part": "mirror_half_in",
+        "part_number": "",
+        "auto_angle": false,
+        "optics": {}
+      },
+      {
+        "id": "spd",
+        "kind": "single_photon",
+        "x": 520,
+        "y": 0,
+        "angle": 0,
+        "label": "SPD1",
+        "notes": "Demo assumptions only: 0.001 pW input, zero dark rate for this example; not device calibration.",
+        "part": "spdm25b",
+        "part_number": "",
+        "auto_angle": false,
+        "optics": {
+          "input_power_pw": 0.001,
+          "dark_cps": 0,
+          "integration_s": 1
+        }
+      },
+      {
+        "id": "counter",
+        "kind": "photon_counter",
+        "x": 0,
+        "y": 150,
+        "angle": 0,
+        "label": "CNT1",
+        "notes": "",
+        "part": "lbspcm4",
+        "part_number": "",
+        "auto_angle": false,
+        "optics": {
+          "gate_s": 1,
+          "channels": {
+            "CH1": "spd"
+          }
+        }
+      },
+      {
+        "id": "odl",
+        "kind": "delay_line",
+        "x": 130,
+        "y": 150,
+        "angle": 0,
+        "label": "ODL1",
+        "notes": "",
+        "part": "delay_odl600",
+        "part_number": "",
+        "auto_angle": false,
+        "optics": {
+          "position_mm": 100,
+          "reference_mm": 0
+        }
+      }
+    ],
+    "links": [
+      {
+        "id": "k0",
+        "source": "laser",
+        "target": "m1",
+        "color": "#b0122b",
+        "wavelength_nm": 850,
+        "label": ""
+      },
+      {
+        "id": "k1",
+        "source": "m1",
+        "target": "m2",
+        "color": "#b0122b",
+        "wavelength_nm": 850,
+        "label": ""
+      },
+      {
+        "id": "k2",
+        "source": "m2",
+        "target": "spd",
+        "color": "#b0122b",
+        "wavelength_nm": 850,
+        "label": ""
+      }
+    ]
+  },
+  "lab_sheet": {
+    "points": [],
+    "names": {},
+    "include_log": true,
+    "history": 1,
+    "include_picture": true
+  }
+}

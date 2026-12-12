@@ -1,0 +1,50 @@
+{
+  "HP-PLNAPO50XNIR-HR": {
+    "passed": true,
+    "triangles": 12000,
+    "source_hash_matches": true,
+    "bounds": [
+      -96.00005340576172,
+      1.0436096431476471e-14,
+      -20.158538818359375,
+      20.149131774902344,
+      -20.129045486450195,
+      20.151824951171875
+    ],
+    "positive_dimensions": true,
+    "base_plane_error_mm": 0.008596213873360625,
+    "max_cad_bound_error_mm": 0.009407231402370542
+  },
+  "HSC-410": {
+    "passed": true,
+    "triangles": 18000,
+    "source_hash_matches": true,
+    "bounds": [
+      -305.33935546875,
+      16.211414337158203,
+      -92.0202865600586,
+      66.97972106933594,
+      -99.50016784667969,
+      51.49770736694336
+    ],
+    "positive_dimensions": true,
+    "base_plane_error_mm": 1.1194703120054328e-06,
+    "max_cad_bound_error_mm": 0.058896538110047914
+  },
+  "LBL-473-100mW": {
+    "passed": true,
+    "triangles": 12000,
+    "source_hash_matches": true,
+    "bounds": [
+      -177.5,
+      32.5,
+      -28.0,
+      42.0,
+      -35.400001525878906,
+      22.600004196166992
+    ],
+    "positive_dimensions": true,
+    "base_plane_error_mm": 1.525878779773393e-06,
+    "max_cad_bound_error_mm": 4.19616697655556e-06
+  }
+}
